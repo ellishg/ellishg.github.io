@@ -30,6 +30,10 @@ Most people probably connected their GameCube via the analog AV out port with co
 
 Carby is a dongle to convert the digital AV port to HDMI to easily connect to modern TVs. I would rather replace the port itself, but that requires complex soldering and is really expensive.
 
+# SD2SP2
+
+I also picked up an [SD2SP2 adapter](https://www.thevintagegamers.com/2022/12/sd2sp2-pro-for-the-nintendo-gamecube/), which lets me access an SD card without opening the console. With an SD card inserted in the adapter, I can use Swiss to copy files to the SD card in the FlippyDrive.
+
 # Usage
 * To enter pairing mode, hold the reset button for 7-9 seconds and the four LEDs should blink quickly.
 * On a Switch 2 GameCube controller...
