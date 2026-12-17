@@ -18,13 +18,13 @@ Orient Last Layer
 ### Corner Orientation
 | Name | Image |  Algorithm |
 |:----:|:-----:|:----------:|
-| Sune | <img src="oll/sune.png"> | __R U R' U R U2 R'__ |
-| Anti-Sune | <img src="oll/anti_sune.png"> | __R' U' R U' R' U2 R__ |
-| Car 🚗 | <img src="oll/car.png"> | __F (R U R' U')*3 F'__ |
-| Blinker 🚨 | <img src="oll/blinker.png"> | __R U2 R2 U' R2 U' R2 U2 R__ |
-| Headlights | <img src="oll/headlights.png"> | __R2 D R' U2 R D' R' U2 R'__ |
-| Chameleon 🐸 | <img src="oll/chameleon.png"> | __r U R' U' r' F R F'__ |
-| Bowtie 🎀 | <img src="oll/bowtie.png"> | __F' r U R' U' r' F R__ |
+| Sune | <img src="oll/sune.png"> | {{<rubiks text="__R U R' U R U2 R'__" alg="R_U_R-_U_R_U2_R-" />}} |
+| Anti-Sune | <img src="oll/anti_sune.png"> | {{<rubiks text="__R' U' R U' R' U2 R__" alg="R-_U-_R_U-_R-_U2_R" />}} |
+| Car 🚗 | <img src="oll/car.png"> | {{<rubiks text="__F (R U R' U')*3 F'__" alg="F_(R_U_R-_U-)3_F-" />}} |
+| Blinker 🚨 | <img src="oll/blinker.png"> | {{<rubiks text="__R U2 R2 U' R2 U' R2 U2 R__" alg="R_U2_R2_U-_R2_U-_R2_U2_R" />}} |
+| Headlights | <img src="oll/headlights.png"> | {{<rubiks text="__R2 D R' U2 R D' R' U2 R'__" alg="R2_D_R-_U2_R_D-_R-_U2_R-" />}} |
+| Chameleon 🐸 | <img src="oll/chameleon.png"> | {{<rubiks text="__r U R' U' r' F R F'__" alg="r_U_R-_U-_r-_F_R_F-" />}} |
+| Bowtie 🎀 | <img src="oll/bowtie.png"> | {{<rubiks text="__F' r U R' U' r' F R__" alg="F-_r_U_R-_U-_r-_F_R" />}} |
 
 ## 2 Look PLL
 Permute Last Layer
