@@ -48,17 +48,17 @@ Permute Last Layer
 
 | Name | Image | Algorithm | Inverse |
 |:----:|:-----:|:---------:|:-------:|
-| Edge Orientation | <img src="blind/edge.png"> | {{<rubiks text="__M' U M' U M' U2 M U M U M U2__" alg="M-UM-UM-U2MUMUMU2" />}} |
+| Edge Orientation | <img src="blind/edge.png"> | {{<rubiks text="__M' U M' U M' U2 M U M U M U2__" alg="M-UM-UM-U2MUMUMU2" />}} | |
 | Corner Orientation Pair | <img src="blind/corner1.png"> <img src="blind/corner2.png"> | __R' D' R D R' D' R__ | __R' D R D' R' D R__ |
 | Corner Orientation Triple | <img src="blind/corner3.png"> | __(R' D' R D)*2__ | __(R' D R D')*2__ |
-| Corner 3-Cycle | <img src="pll/corner_3cycle.png"> | __x R' U R' D2 R U' R' D2 R2__ |
-| CCW Corner 3-Cycle | <img src="pll/corner_ccw_3cycle.png"> | __R B' R F2 R' B R F2 R2__ |
+| Corner 3-Cycle | <img src="pll/corner_3cycle.png"> | __x R' U R' D2 R U' R' D2 R2__ | |
+| CCW Corner 3-Cycle | <img src="pll/corner_ccw_3cycle.png"> | __R B' R F2 R' B R F2 R2__ | |
 | Edge 3-Cycle | <img src="pll/edge_cw_3cycle.png"> | __R2 U R U R' U' R' U' R' U R'__ | __R U' R U R U R U' R' U' R2__ |
 
 ## Pocket Cube (2x2)
 | Name | Image | Algorithm | Inverse |
 |:----:|:-----:|:---------:|:-------:|
-| Corner T-Perm | <img src="pocket/t_perm.png"> | {{<rubiks text="__(R U R' U') (R' F) (R2 U') (R' U' R U) (R' F')__" puzzle="2x2x2" alg="(R_U_R-_U-)_(R-_F)_(R2_U-)_(R-_U-_R_U)_(R-_F-)" setup="F_R_U-_R-_U_R_U_R2_F-_R_U_R_U-_R-" />}} |
+| Corner T-Perm | <img src="pocket/t_perm.png"> | {{<rubiks text="__(R U R' U') (R' F) (R2 U') (R' U' R U) (R' F')__" puzzle="2x2x2" alg="(R_U_R-_U-)_(R-_F)_(R2_U-)_(R-_U-_R_U)_(R-_F-)" setup="F_R_U-_R-_U_R_U_R2_F-_R_U_R_U-_R-" />}} | |
 
 
 ## Rubik's Cube Revenge (4x4)
