@@ -93,7 +93,7 @@ Permute Last Layer
 * __y__ 👉 Rotate about __U__ face
 * __z__ 👉 Rotate about __F__ face
 
-A single letter implies a __clockwise__ turn of 90 degrees when viewed directly at the face. If it's followed by a prime, then it implies a __counter-clockwise__ turn. It it's followed by a __2__, then it implies a __half__ turn of 180 degrees.
+A single letter implies a __clockwise__ turn of 90 degrees when viewed directly at the face. If it's followed by a prime, then it implies a __counter-clockwise__ turn. If it's followed by a __2__, then it implies a __half__ turn of 180 degrees.
 
 A lowercase letter means you need to turn two layers of the corresponding face.
 
