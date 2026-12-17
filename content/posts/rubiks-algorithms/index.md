@@ -11,9 +11,9 @@ Orient Last Layer
 ### Edge Orientation
 | Name | Image |  Algorithm |
 |:----:|:-----:|:----------:|
-| Opposite | <img src="oll/opposite.png"> | __F (R U R' U') F'__ |
-| Adjacent | <img src="oll/adjacent.png"> | __f (R U R' U') f'__ |
-| None | <img src="oll/none.png"> | __F (R U R' U') F' f (R U R' U') f'__ |
+| Opposite | <img src="oll/opposite.png"> | {{<rubiks text="__F (R U R' U') F'__" alg="F_(R_U_R-_U-)_F-" />}} |
+| Adjacent | <img src="oll/adjacent.png"> | {{<rubiks text="__f (R U R' U') f'__" alg="f_(R_U_R-_U-)_f-" />}} |
+| None | <img src="oll/none.png"> | {{<rubiks text="__F (R U R' U') F' f (R U R' U') f'__" alg="F_(R_U_R-_U-)_F-_f_(R_U_R-_U-)_f-" />}} |
 
 ### Corner Orientation
 | Name | Image |  Algorithm |
