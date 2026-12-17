@@ -32,16 +32,16 @@ Permute Last Layer
 ### Corner Permutation
 | Name | Image | Algorithm |
 |:----:|:-----:|:---------:|
-| CW Corner 3-Cycle | <img src="pll/corner_3cycle.png"> | __x R' U R' D2 R U' R' D2 R2__ |
-| E-Perm            | <img src="pll/eperm.png"> | __x' R U' R' D R U R' u2 R' U R D R' U' R__ |
+| CW Corner 3-Cycle | <img src="pll/corner_3cycle.png"> | {{<rubiks text="__x R' U R' D2 R U' R' D2 R2__" alg="x_R-_U_R-_D2_R_U-_R-_D2_R2" setup="x" />}} |
+| E-Perm            | <img src="pll/eperm.png"> | {{<rubiks text="__x' R U' R' D R U R' u2 R' U R D R' U' R__" alg="x-_R_U-_R-_D_R_U_R-_u2_R-_U_R_D_R-_U-_R" setup="x-_y2" />}} |
 
 ### Edge Permutation
 | Name | Image | Algorithm |
 |:----:|:-----:|:---------:|
-| CW Edge 3-Cycle | <img src="pll/edge_cw_3cycle.png"> | __R2 U R U R' U' R' U' R' U R'__ |
-| CCW Edge 3-Cycle | <img src="pll/edge_ccw_3cycle.png"> | __R U' R U R U R U' R' U' R2__ |
-| H-Perm |<img src="pll/hperm.png"> | __M2 U M2 U2 M2 U M2__ |
-| Z-Perm | <img src="pll/zperm.png"> | __M2 U M2 U M' U2 M2 U2 M' U2__ |
+| CW Edge 3-Cycle | <img src="pll/edge_cw_3cycle.png"> | {{<rubiks text="__R2 U R U R' U' R' U' R' U R'__" alg="R2_U_R_U_R-_U-_R-_U-_R-_U_R-" />}} |
+| CCW Edge 3-Cycle | <img src="pll/edge_ccw_3cycle.png"> | {{<rubiks text="__R U' R U R U R U' R' U' R2__" alg="R_U-_R_U_R_U_R_U-_R-_U-_R2" />}} |
+| H-Perm |<img src="pll/hperm.png"> | {{<rubiks text="__M2 U M2 U2 M2 U M2__" alg="M2_U_M2_U2_M2_U_M2" />}} |
+| Z-Perm | <img src="pll/zperm.png"> | {{<rubiks text="__M2 U M2 U M' U2 M2 U2 M' U2__" alg="M2_U_M2_U_M-_U2_M2_U2_M-_U2" />}} |
 
 ## Blindfold
 [cubefreak.net/bld/3op_guide.php](https://cubefreak.net/bld/3op_guide.php)
