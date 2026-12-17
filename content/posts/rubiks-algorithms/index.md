@@ -56,9 +56,9 @@ Permute Last Layer
 | Edge 3-Cycle | <img src="pll/edge_cw_3cycle.png"> | __R2 U R U R' U' R' U' R' U R'__ | __R U' R U R U R U' R' U' R2__ |
 
 ## Pocket Cube (2x2)
-| Name | Image | Algorithm | Inverse |
-|:----:|:-----:|:---------:|:-------:|
-| Corner T-Perm | <img src="pocket/t_perm.png"> | {{<rubiks text="__(R U R' U') (R' F) (R2 U') (R' U' R U) (R' F')__" puzzle="2x2x2" alg="(R_U_R-_U-)_(R-_F)_(R2_U-)_(R-_U-_R_U)_(R-_F-)" setup="F_R_U-_R-_U_R_U_R2_F-_R_U_R_U-_R-" />}} | |
+| Name | Image | Algorithm |
+|:----:|:-----:|:---------:|
+| Corner T-Perm | <img src="pocket/t_perm.png"> | {{<rubiks text="__(R U R' U') (R' F) (R2 U') (R' U' R U) (R' F')__" puzzle="2x2x2" alg="(R_U_R-_U-)_(R-_F)_(R2_U-)_(R-_U-_R_U)_(R-_F-)" setup="F_R_U-_R-_U_R_U_R2_F-_R_U_R_U-_R-" />}} |
 
 
 ## Rubik's Cube Revenge (4x4)
